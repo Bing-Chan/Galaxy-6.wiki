@@ -1,2 +1,1 @@
-Welcome to the Galaxy-6 wiki!
-哈哈哈
+整理一下自己在学习过程中使用到的一些技术点
